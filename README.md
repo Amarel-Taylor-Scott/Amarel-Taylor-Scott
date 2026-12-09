@@ -37,4 +37,4 @@ My work builds **deterministic Harbor `0.20.0` multi-axis evaluation matrices** 
 ### Portfolio Hygiene & Evidence Policy
 * **Two GitHub accounts:** Core production/MIT research releases live under [`TaylorAmarelTech`](https://github.com/TaylorAmarelTech); broader experimental catalogs, harness prototypes, and benchmark probes live here under [`Amarel-Taylor-Scott`](https://github.com/Amarel-Taylor-Scott).
 * **Receipt-first discipline:** Only figures tied to dated commits, CSV/JSON receipts, or SHA-256-pinned audits should be cited as empirical evidence; experimental prototypes and directories are labeled accordingly.
-* **Contact:** `TAmarel.Tech@gmail.com` · [Kaggle Profile](https://www.kaggle.com/taylorsamarel) · [Teleion Labs](https://app.teleionlabs.com)
+* **Contact:** `amarel.taylor.s@gmail.com` · [Kaggle Profile](https://www.kaggle.com/taylorsamarel) · [Teleion Labs](https://app.teleionlabs.com)
