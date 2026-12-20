@@ -12,6 +12,9 @@ I am a [Kaggle Notebooks Grandmaster](https://www.kaggle.com/taylorsamarel) and 
 ## Open-source automation, research & data toolkits (MIT, stdlib-first)
 
 - **[medallion-org-brain-kit](https://github.com/Amarel-Taylor-Scott/medallion-org-brain-kit)**: Bronze -> Silver -> Gold SQLite FTS5 knowledge medallion with zero-secret scrubbing and recurring simulation utilities.
+- [grant-and-funding-radar](https://github.com/Amarel-Taylor-Scott/grant-and-funding-radar) - EV/hr funding, startup credits, and live Grants.gov NOFO discovery engine (MIT)
+- [agent-cost-shield-proxy](https://github.com/Amarel-Taylor-Scott/agent-cost-shield-proxy) - Deterministic multi-agent budget firewall, loop-breaker, and model-tier fallback router (MIT)
+- [multihop-contradiction-verifier](https://github.com/Amarel-Taylor-Scott/multihop-contradiction-verifier) - Lightweight multi-document claim graph builder and contradiction audit verifier (MIT)
 - **[human-pace-social-autoposter](https://github.com/Amarel-Taylor-Scott/human-pace-social-autoposter)**: Approval-gated durable SQLite publishing queue with safety guards, daily caps, idempotency keys, and instant rate-limit circuit breakers.
 - **[multi-signal-lead-scorer](https://github.com/Amarel-Taylor-Scott/multi-signal-lead-scorer)**: Multi-factor signal scoring engine and engagement mechanics analyzer (archetypes, hook lifts, reply-loop patterns).
 - **[pinterest-pin-studio](https://github.com/Amarel-Taylor-Scott/pinterest-pin-studio)**: Batch visual-card planner, trigram-Jaccard duplicate blocker, cooldown scheduler, bulk CSV exporter, and `1000x1500` SVG card renderer.
