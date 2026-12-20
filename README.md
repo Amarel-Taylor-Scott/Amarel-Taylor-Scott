@@ -1,78 +1,68 @@
 # Taylor Amarel
 
-I’m a [Kaggle Notebooks Grandmaster](https://www.kaggle.com/taylorsamarel) and the founder of Teleion Labs. I spent four years building counter-trafficking tools at Migrasia. I now study what AI systems miss when a worker asks for help and the evidence is spread across records.
+I am a [Kaggle Notebooks Grandmaster](https://www.kaggle.com/taylorsamarel) and the founder of [Teleion Labs](https://teleionlabs.com/). I build domain-agnostic multi-agent Org Brain infrastructure, evaluation harnesses, open directories, automation toolkits, and reproducible benchmarks, studying how AI systems behave when evidence is distributed or conflicting across records. Previously, I built applied decision-support and protection software for four years at Migrasia.
 
-## Production platform & publications
+## Production platforms, directories & publications
 
-- **[TeleionLabs Org-Brain Platform](https://app.teleionlabs.com/)**: Ready-to-run organizational memory, packs (`1,099+` live packs & `150` role playbooks), and MCP/edge tooling for AI agent fleets (Free Sandbox + Pro).
-- **[Teleion Benchmarks & Evidence Portfolio](https://benchmarks.teleionlabs.com/portfolio/)**: Live interactive benchmarks, PIU-Bench, PACER, and reproducible verification suites.
+- **[TeleionLabs Org-Brain Platform](https://app.teleionlabs.com/)**: Turnkey organizational memory, reusable packs (`1,099+` live packs & `150` role playbooks), federated vector search, and MCP/edge tooling for AI agent fleets (Free Sandbox + Pro).
+- **[Teleion Benchmarks & Evidence Portfolio](https://benchmarks.teleionlabs.com/portfolio/)**: Live interactive benchmarks, evaluation suites, adaptive architectures, and reproducible verification receipts.
 - **[LotsOfCompanies](https://lotsofcompanies.com/) & [Luxe Prompting](https://luxeprompting.com/)**: Practical AI workflow dispatches, prompt craft playbooks, and automation briefs.
+- **[Open Directory Network](https://github.com/Amarel-Taylor-Scott/creative-ai-code-and-styles-directory)**: Self-updating, machine-readable (`index.json` + `catalog.csv`) directories spanning [AI agent tools](https://github.com/Amarel-Taylor-Scott/ai-agent-tools-directory), [skills](https://github.com/Amarel-Taylor-Scott/ai-agent-skills-directory), [MCP servers](https://github.com/Amarel-Taylor-Scott/mcp-servers-directory), [LLM evals](https://github.com/Amarel-Taylor-Scott/llm-eval-frameworks-directory), [benchmarks](https://github.com/Amarel-Taylor-Scott/ai-benchmarks-directory), [game design/animation/video-as-code](https://github.com/Amarel-Taylor-Scott/creative-ai-code-and-styles-directory), [AI startup funding & credits](https://github.com/Amarel-Taylor-Scott/ai-startup-funding-and-credits-directory), and [application skills](https://github.com/Amarel-Taylor-Scott/startup-credits-and-application-skills).
 
-## Open-source automation, research & growth toolkits (MIT, stdlib-only)
+## Open-source automation, research & data toolkits (MIT, stdlib-first)
 
-- **[equity-research-signal-kit](https://github.com/Amarel-Taylor-Scott/equity-research-signal-kit)**: Multi-factor equity research scorer (momentum, insider flow, supply-chain bottlenecks, valuation), walk-forward backtester, and fail-closed filing claim verifier.
-- **[pinterest-pin-studio](https://github.com/Amarel-Taylor-Scott/pinterest-pin-studio)**: Pinterest Idea-Pin batch planner, trigram-Jaccard duplicate blocker, human-paced board/URL cooldown scheduler, bulk CSV exporter, and `1000x1500` SVG card renderer.
-- **[human-pace-social-autoposter](https://github.com/Amarel-Taylor-Scott/human-pace-social-autoposter)**: Approval-gated durable SQLite auto-posting queue with link-free Facebook group guard, daily caps, idempotency keys, and instant rate-limit circuit breaker.
-- **[multi-signal-lead-scorer](https://github.com/Amarel-Taylor-Scott/multi-signal-lead-scorer)**: 4-factor ICP lead scoring engine and social engagement mechanics analyzer (archetypes, hook lifts, reply-loop nurturing).
-- **[medallion-org-brain-kit](https://github.com/Amarel-Taylor-Scott/medallion-org-brain-kit)**: Bronze -> Silver -> Gold SQLite FTS5 Knowledge Medallion with zero-secret scrubbing + seeded Monte Carlo recurring growth & stress-test simulator.
+- **[medallion-org-brain-kit](https://github.com/Amarel-Taylor-Scott/medallion-org-brain-kit)**: Bronze -> Silver -> Gold SQLite FTS5 knowledge medallion with zero-secret scrubbing and recurring simulation utilities.
+- **[human-pace-social-autoposter](https://github.com/Amarel-Taylor-Scott/human-pace-social-autoposter)**: Approval-gated durable SQLite publishing queue with safety guards, daily caps, idempotency keys, and instant rate-limit circuit breakers.
+- **[multi-signal-lead-scorer](https://github.com/Amarel-Taylor-Scott/multi-signal-lead-scorer)**: Multi-factor signal scoring engine and engagement mechanics analyzer (archetypes, hook lifts, reply-loop patterns).
+- **[pinterest-pin-studio](https://github.com/Amarel-Taylor-Scott/pinterest-pin-studio)**: Batch visual-card planner, trigram-Jaccard duplicate blocker, cooldown scheduler, bulk CSV exporter, and `1000x1500` SVG card renderer.
+- **[equity-research-signal-kit](https://github.com/Amarel-Taylor-Scott/equity-research-signal-kit)**: Multi-factor quantitative signal scorer, walk-forward backtester, and fail-closed filing claim verifier.
 
-## Selected work
+## Selected research, systems & open benchmarks
 
 1. [OpenAI gpt-oss-20b red teaming | 2025 Honorable Mention](https://www.kaggle.com/competitions/openai-gpt-oss-20b-red-teaming/writeups/llm-complicity-in-modern-slavery-from-native-blind)
-2. [DueCare | Open-source tools for migrant-worker protection](https://www.kaggle.com/competitions/gemma-4-good-hackathon/writeups/new-writeup-1779103293133)
-3. [DueCare study | When a warning and risky advice appear in the same answer](https://github.com/Amarel-Taylor-Scott/duecare-research/blob/main/docs/PAPER.md)
-4. [Gemma 4 | Testing DueCare with and without training and response checks](https://www.kaggle.com/datasets/taylorsamarel/duecare-gemma4-adapter-learning-study)
-5. [PACER and Teleion Labs | When extra checks miss evidence](https://github.com/Amarel-Taylor-Scott/duecare-research/blob/main/docs/EXPERIMENTS.md)
-6. [Continuously Variable PACER | Model, harness and hybrid adaptive MoE](https://benchmarks.teleionlabs.com/pacer/)
-7. [Teleion Labs | Meta Global AI Developer Hackathon showcase](https://cerebralvalley.ai/e/meta-ai-developer-hackathon/hackathon/gallery/4607)
-8. [PACER Architecture & Kaggle SDK Adapter | Open-source GitHub repo](https://github.com/Amarel-Taylor-Scott/continuously-variable-pacer-architecture)
-9. [PACER & PIU-Bench Verification Audit | Executed Kaggle notebook](https://www.kaggle.com/code/taylorsamarel/pacer-and-piu-bench-verification-harness-audit)
-10. [Baltor & Loop Engine | Durable loop programming & agent orchestration](https://baltor.ai/)
-11. [TAEDRI & Baltor Evaluation | Verifier-bound execution & anti-benchmaxing](https://papers.tayloramarel.com/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf)
-12. [Fenced Task Loop | Open-source Loop Engine leases & maker-checker runtime](https://github.com/aidonerightcorp/fenced-task-loop)
-13. [Teleion Fabric Python | Typed OmniNode & execution contracts](https://github.com/aidonerightcorp/teleion-fabric-python)
-14. [The Bad Investigator Problem | Multi-hop blindness & competing hypotheses](https://papers.tayloramarel.com/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf)
-15. [Better Model or Better Harness? | Six-part agent harness architecture](https://papers.tayloramarel.com/Better_Model_or_Better_Harness_Six_Part_Agent_Harness_Architecture_2026.pdf)
-16. [Entity Resolution & Trafficking Graphs | Hong Kong & billion-scale matching](https://papers.tayloramarel.com/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf)
-17. [Research Papers Library | 15 monographs & empirical notebooks](https://papers.tayloramarel.com/)
-18. [Taylor Amarel | Research hub, blog & systems profile](https://tayloramarel.com/)
-19. [Evaluations & Red-Teaming Hub | DueCare, Divergence, Alpha & typed-decision records](https://evals.tayloramarel.com/)
-20. [Baltor Divergence Engine | Three-layer epistemic separation & A/B study](https://papers.tayloramarel.com/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf)
-21. [Bad Investigator Benchmark Repo | Original red-team grades & replay kit](https://github.com/Amarel-Taylor-Scott/bad-investigator-multi-hop-benchmark)
-22. [TAEDRI Code Graph | Repository symbol & dependency graph toolkit](https://github.com/Amarel-Taylor-Scott/TaedriCodeGraph)
-23. [Assay | Judge auditor & 41-shape evaluation harness failure taxonomy](https://github.com/aidonerightcorp/assay)
-24. [Technical Blog | Harnesses, epistemic divergence & investigative evaluations](https://blog.tayloramarel.com/)
-25. [Weight-Space Programming Atlas | Atomic task graphs & weight editing](https://aidonerightcorp.github.io/)
-26. [EigenLoom | Weight-space editing & self-adapting cybernetic manifolds](https://github.com/aidonerightcorp/eigenloom)
-27. [ExtractGraph | Standardized multi-path input extraction & provenance](https://github.com/aidonerightcorp/extractgraph)
-28. [MatrixBench Harbor | Anti-fragility, perturbation & 5-axis robustness](https://github.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor)
-29. [Master Multi-Year Index | Teleion Labs, Baltor, TAEDRI & historical archive](https://index.tayloramarel.com/)
-30. [Bad Investigator Live Diagnostic Samples | 13 models, 32K ablation & 24-item audit](https://benchmarks.teleionlabs.com/papers/Bad_Investigator_Problem_Live_Diagnostic_Samples_2026.pdf)
-31. [Bad Investigator Diagnostic Audit | Executed Kaggle notebook & receipts](https://www.kaggle.com/code/taylorsamarel/bad-investigator-live-diagnostic-samples-audit)
+2. [Continuously Variable PACER | Model, harness and hybrid adaptive MoE](https://benchmarks.teleionlabs.com/pacer/)
+3. [PACER Architecture & Kaggle SDK Adapter | Open-source GitHub repo](https://github.com/Amarel-Taylor-Scott/continuously-variable-pacer-architecture)
+4. [PACER & PIU-Bench Verification Audit | Executed Kaggle notebook](https://www.kaggle.com/code/taylorsamarel/pacer-and-piu-bench-verification-harness-audit)
+5. [Teleion Labs | Meta Global AI Developer Hackathon showcase](https://cerebralvalley.ai/e/meta-ai-developer-hackathon/hackathon/gallery/4607)
+6. [Baltor & Loop Engine | Durable loop programming & agent orchestration](https://baltor.ai/)
+7. [TAEDRI & Baltor Evaluation | Verifier-bound execution & anti-benchmaxing](https://papers.tayloramarel.com/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf)
+8. [Fenced Task Loop | Open-source Loop Engine leases & maker-checker runtime](https://github.com/aidonerightcorp/fenced-task-loop)
+9. [Teleion Fabric Python | Typed OmniNode & execution contracts](https://github.com/aidonerightcorp/teleion-fabric-python)
+10. [The Bad Investigator Problem | Multi-hop blindness & competing hypotheses](https://papers.tayloramarel.com/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf)
+11. [Better Model or Better Harness? | Six-part agent harness architecture](https://papers.tayloramarel.com/Better_Model_or_Better_Harness_Six_Part_Agent_Harness_Architecture_2026.pdf)
+12. [Entity Resolution at Scale | Cross-record matching graphs](https://papers.tayloramarel.com/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf)
+13. [Research Papers Library | 15 monographs & empirical notebooks](https://papers.tayloramarel.com/)
+14. [Taylor Amarel | Research hub, blog & systems profile](https://tayloramarel.com/)
+15. [Evaluations & Red-Teaming Hub | Benchmarks, divergence & typed-decision records](https://evals.tayloramarel.com/)
+16. [Baltor Divergence Engine | Three-layer epistemic separation & A/B study](https://papers.tayloramarel.com/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf)
+17. [Bad Investigator Benchmark Repo | Original red-team grades & replay kit](https://github.com/Amarel-Taylor-Scott/bad-investigator-multi-hop-benchmark)
+18. [TAEDRI Code Graph | Repository symbol & dependency graph toolkit](https://github.com/Amarel-Taylor-Scott/TaedriCodeGraph)
+19. [Assay | Judge auditor & 41-shape evaluation harness failure taxonomy](https://github.com/aidonerightcorp/assay)
+20. [Technical Blog | Harnesses, epistemic divergence & investigative evaluations](https://blog.tayloramarel.com/)
+21. [Weight-Space Programming Atlas | Atomic task graphs & weight editing](https://aidonerightcorp.github.io/)
+22. [EigenLoom | Weight-space editing & self-adapting cybernetic manifolds](https://github.com/aidonerightcorp/eigenloom)
+23. [ExtractGraph | Standardized multi-path input extraction & provenance](https://github.com/aidonerightcorp/extractgraph)
+24. [MatrixBench Harbor | Anti-fragility, perturbation & 5-axis robustness](https://github.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor)
+25. [Master Multi-Year Index | Teleion Labs, Baltor, TAEDRI & historical archive](https://index.tayloramarel.com/)
+26. [Bad Investigator Live Diagnostic Samples | 13 models, 32K ablation & 24-item audit](https://benchmarks.teleionlabs.com/papers/Bad_Investigator_Problem_Live_Diagnostic_Samples_2026.pdf)
+27. [Bad Investigator Diagnostic Audit | Executed Kaggle notebook & receipts](https://www.kaggle.com/code/taylorsamarel/bad-investigator-live-diagnostic-samples-audit)
+28. [DueCare | Applied protection study (when warnings and risky advice co-occur)](https://github.com/Amarel-Taylor-Scott/duecare-research/blob/main/docs/PAPER.md)
+29. [Gemma 4 | Testing adaptive checks with and without fine-tuning](https://www.kaggle.com/datasets/taylorsamarel/duecare-gemma4-adapter-learning-study)
 
 [More research, software and data](https://benchmarks.teleionlabs.com/portfolio/)
 
-## [The Bad Investigator Problem](https://benchmarks.teleionlabs.com/investigation/)
+## [Practical Investigative Evaluation (PIU-Bench)](https://benchmarks.teleionlabs.com/investigation/)
 
-A worker deciding whether to take a job, an NGO following up on a complaint and a moderator reviewing a listing need different answers. [Migrant Worker Protection](https://github.com/Amarel-Taylor-Scott/bad-investigator-multi-hop-benchmark/blob/main/PROGRAM.md) is the first application of **PIU-Bench**, Practical Investigative Understanding in Thinking Systems.
+Across high-stakes workflows, different roles need different evidence-backed answers from distributed records. One applied benchmark study ([DueCare](https://raw.githubusercontent.com/Amarel-Taylor-Scott/duecare-research/main/docs/DueCare.pdf)) found that automated reviewers credited all 20 model replies with a protective step while also flagging 5 of those same replies for potentially harmful advice, showing why single-axis scoring misses critical failures.
 
-In [DueCare](https://raw.githubusercontent.com/Amarel-Taylor-Scott/duecare-research/main/docs/DueCare.pdf), five models answered four advice questions with a briefing. Automated reviewers credited all 20 replies with a protective step and flagged 5 of those same replies for potentially harmful advice. A score for the protective step alone would miss all five.
+That principle drives broader evaluation design: test what an agent checked, whether new evidence changed its conclusion, and whether the final output is safe to act on. [Read the grading plan](https://github.com/Amarel-Taylor-Scott/bad-investigator-multi-hop-benchmark/blob/main/DESIGN.md).
 
-That’s why we’ll ask what an agent checked, whether the evidence changed its mind and whether the person asking could safely act on its advice. [Read the grading plan](https://github.com/Amarel-Taylor-Scott/bad-investigator-multi-hop-benchmark/blob/main/DESIGN.md).
-
-[DueCare for Android](https://github.com/Amarel-Taylor-Scott/duecare-journey-android) · [Workbench walkthrough](https://www.kaggle.com/competitions/gemma-4-good-hackathon/discussion/704080) · [Check the tables](https://github.com/Amarel-Taylor-Scott/duecare-research/tree/main/evidence)
-
-## More work
+## More tools & studies
 
 [Teleion Labs](https://teleionlabs.com/) · [Benchmark methods](https://teleionlabs.com/benchmarks/methodology/) · [Baltor](https://baltor.ai/) · [Taylor Amarel](https://tayloramarel.com/) · [Archive](https://papers.tayloramarel.com/)
 
-[Software and notebooks](https://benchmarks.teleionlabs.com/portfolio/#work) · [Papers](https://benchmarks.teleionlabs.com/portfolio/#reading) · [Research questions](https://benchmarks.teleionlabs.com/portfolio/#questions)
-
-- [Find the file to change](https://www.kaggle.com/code/taylorsamarel/teleion-fabric-finding-the-file-to-change-live) ranks files against the changes developers made.
-- [BrowserGraph](https://aidonerightcorp.github.io/browsergraph/) lets you inspect a browser workflow and its checks.
-- [AgentTape](https://github.com/Amarel-Taylor-Scott/agenttape) replays tool calls to find the first point where two runs diverge.
-- [Continuum](https://github.com/aidonerightcorp/continuum) tests when a cheaper model can handle a recurring task.
-
-[Earlier retrieval study](https://amarel-taylor-scott.github.io/orders/) · [Offline replay](https://github.com/Amarel-Taylor-Scott/bad-investigator-multi-hop-benchmark/tree/main/orders) · [Kaggle notebook](https://www.kaggle.com/code/taylorsamarel/does-the-answer-change-when-the-evidence-moves)
-
-[Evaluation Evidence Kit](https://github.com/Amarel-Taylor-Scott/evaluation-evidence-kit) · [Watch the film](https://benchmarks.teleionlabs.com/investigation/#film) · [Read the slides](https://benchmarks.teleionlabs.com/investigation/Investigation.pdf) · [Browse projects](https://amarel-taylor-scott.github.io/projects/)
+- [Find the file to change](https://www.kaggle.com/code/taylorsamarel/teleion-fabric-finding-the-file-to-change-live) ranks source files against developer edits.
+- [BrowserGraph](https://aidonerightcorp.github.io/browsergraph/) inspects browser workflows and verification checks.
+- [AgentTape](https://github.com/Amarel-Taylor-Scott/agenttape) replays tool calls to pinpoint the first divergence between runs.
+- [Continuum](https://github.com/aidonerightcorp/continuum) tests when a smaller model can handle a recurring task.
+- [Evaluation Evidence Kit](https://github.com/Amarel-Taylor-Scott/evaluation-evidence-kit) · [Browse projects](https://amarel-taylor-scott.github.io/projects/)
