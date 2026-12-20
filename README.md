@@ -29,8 +29,8 @@ I am a [Kaggle Notebooks Grandmaster](https://www.kaggle.com/taylorsamarel) and 
 5. [Teleion Labs | Meta Global AI Developer Hackathon showcase](https://cerebralvalley.ai/e/meta-ai-developer-hackathon/hackathon/gallery/4607)
 6. [Baltor & Loop Engine | Durable loop programming & agent orchestration](https://baltor.ai/)
 7. [TAEDRI & Baltor Evaluation | Verifier-bound execution & anti-benchmaxing](https://papers.tayloramarel.com/With_and_Without_Baltor_Ollama_Cloud_Evaluations_and_TAEDRI_2026.pdf)
-8. [Fenced Task Loop | Open-source Loop Engine leases & maker-checker runtime](https://github.com/aidonerightcorp/fenced-task-loop)
-9. [Teleion Fabric Python | Typed OmniNode & execution contracts](https://github.com/aidonerightcorp/teleion-fabric-python)
+8. Fenced Task Loop | Open-source Loop Engine leases & maker-checker runtime *(non-link note: mirror under migration from legacy org account)*
+9. Teleion Fabric Python | Typed OmniNode & execution contracts *(non-link note: mirror under migration from legacy org account)*
 10. [The Bad Investigator Problem | Multi-hop blindness & competing hypotheses](https://papers.tayloramarel.com/The_Bad_Investigator_Problem_Multi_Hop_Blindness_and_Competing_Hypotheses_2026.pdf)
 11. [Better Model or Better Harness? | Six-part agent harness architecture](https://papers.tayloramarel.com/Better_Model_or_Better_Harness_Six_Part_Agent_Harness_Architecture_2026.pdf)
 12. [Entity Resolution at Scale | Cross-record matching graphs](https://papers.tayloramarel.com/Entity_Resolution_at_Billions_Per_Day_and_Cross_Border_Trafficking_Graphs_2026.pdf)
@@ -40,11 +40,11 @@ I am a [Kaggle Notebooks Grandmaster](https://www.kaggle.com/taylorsamarel) and 
 16. [Baltor Divergence Engine | Three-layer epistemic separation & A/B study](https://papers.tayloramarel.com/Baltor_Divergence_Engine_9_Stage_Architecture_and_Live_Ollama_Ab_Study_2026.pdf)
 17. [Bad Investigator Benchmark Repo | Original red-team grades & replay kit](https://github.com/Amarel-Taylor-Scott/bad-investigator-multi-hop-benchmark)
 18. [TAEDRI Code Graph | Repository symbol & dependency graph toolkit](https://github.com/Amarel-Taylor-Scott/TaedriCodeGraph)
-19. [Assay | Judge auditor & 41-shape evaluation harness failure taxonomy](https://github.com/aidonerightcorp/assay)
+19. Assay | Judge auditor & 41-shape evaluation harness failure taxonomy *(non-link note: mirror under migration from legacy org account)*
 20. [Technical Blog | Harnesses, epistemic divergence & investigative evaluations](https://blog.tayloramarel.com/)
-21. [Weight-Space Programming Atlas | Atomic task graphs & weight editing](https://aidonerightcorp.github.io/)
-22. [EigenLoom | Weight-space editing & self-adapting cybernetic manifolds](https://github.com/aidonerightcorp/eigenloom)
-23. [ExtractGraph | Standardized multi-path input extraction & provenance](https://github.com/aidonerightcorp/extractgraph)
+21. Weight-Space Programming Atlas | Atomic task graphs & weight editing *(non-link note: mirror under migration from legacy org account)*
+22. EigenLoom | Weight-space editing & self-adapting cybernetic manifolds *(non-link note: mirror under migration from legacy org account)*
+23. ExtractGraph | Standardized multi-path input extraction & provenance *(non-link note: mirror under migration from legacy org account)*
 24. [MatrixBench Harbor | Anti-fragility, perturbation & 5-axis robustness](https://github.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor)
 25. [Master Multi-Year Index | Teleion Labs, Baltor, TAEDRI & historical archive](https://index.tayloramarel.com/)
 26. [Bad Investigator Live Diagnostic Samples | 13 models, 32K ablation & 24-item audit](https://benchmarks.teleionlabs.com/papers/Bad_Investigator_Problem_Live_Diagnostic_Samples_2026.pdf)
@@ -65,7 +65,7 @@ That principle drives broader evaluation design: test what an agent checked, whe
 [Teleion Labs](https://teleionlabs.com/) · [Benchmark methods](https://teleionlabs.com/benchmarks/methodology/) · [Baltor](https://baltor.ai/) · [Taylor Amarel](https://tayloramarel.com/) · [Archive](https://papers.tayloramarel.com/)
 
 - [Find the file to change](https://www.kaggle.com/code/taylorsamarel/teleion-fabric-finding-the-file-to-change-live) ranks source files against developer edits.
-- [BrowserGraph](https://aidonerightcorp.github.io/browsergraph/) inspects browser workflows and verification checks.
+- BrowserGraph *(non-link note: mirror under migration from legacy org account)* inspects browser workflows and verification checks.
 - [AgentTape](https://github.com/Amarel-Taylor-Scott/agenttape) replays tool calls to pinpoint the first divergence between runs.
-- [Continuum](https://github.com/aidonerightcorp/continuum) tests when a smaller model can handle a recurring task.
+- Continuum *(non-link note: mirror under migration from legacy org account)* tests when a smaller model can handle a recurring task.
 - [Evaluation Evidence Kit](https://github.com/Amarel-Taylor-Scott/evaluation-evidence-kit) · [Browse projects](https://amarel-taylor-scott.github.io/projects/)
