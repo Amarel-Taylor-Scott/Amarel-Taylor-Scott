@@ -2,6 +2,12 @@
 
 I’m a [Kaggle Notebooks Grandmaster](https://www.kaggle.com/taylorsamarel) and the founder of Teleion Labs. I spent four years building counter-trafficking tools at Migrasia. I now study what AI systems miss when a worker asks for help and the evidence is spread across records.
 
+## Production platform & publications
+
+- **[TeleionLabs Org-Brain Platform](https://app.teleionlabs.com/)** — Ready-to-run organizational memory, packs (`1,099+` live packs & `150` role playbooks), and MCP/edge tooling for AI agent fleets (Free Sandbox + Pro).
+- **[Teleion Benchmarks & Evidence Portfolio](https://benchmarks.teleionlabs.com/portfolio/)** — Live interactive benchmarks, PIU-Bench, PACER, and reproducible verification suites.
+- **[LotsOfCompanies](https://lotsofcompanies.com/) & [Luxe Prompting](https://luxeprompting.com/)** — Practical AI workflow dispatches, prompt craft playbooks, and automation briefs.
+
 ## Selected work
 
 1. [OpenAI gpt-oss-20b red teaming | 2025 Honorable Mention](https://www.kaggle.com/competitions/openai-gpt-oss-20b-red-teaming/writeups/llm-complicity-in-modern-slavery-from-native-blind)
