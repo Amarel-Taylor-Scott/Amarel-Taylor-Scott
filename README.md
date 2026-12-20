@@ -4,9 +4,17 @@ I’m a [Kaggle Notebooks Grandmaster](https://www.kaggle.com/taylorsamarel) and
 
 ## Production platform & publications
 
-- **[TeleionLabs Org-Brain Platform](https://app.teleionlabs.com/)** — Ready-to-run organizational memory, packs (`1,099+` live packs & `150` role playbooks), and MCP/edge tooling for AI agent fleets (Free Sandbox + Pro).
-- **[Teleion Benchmarks & Evidence Portfolio](https://benchmarks.teleionlabs.com/portfolio/)** — Live interactive benchmarks, PIU-Bench, PACER, and reproducible verification suites.
-- **[LotsOfCompanies](https://lotsofcompanies.com/) & [Luxe Prompting](https://luxeprompting.com/)** — Practical AI workflow dispatches, prompt craft playbooks, and automation briefs.
+- **[TeleionLabs Org-Brain Platform](https://app.teleionlabs.com/)**: Ready-to-run organizational memory, packs (`1,099+` live packs & `150` role playbooks), and MCP/edge tooling for AI agent fleets (Free Sandbox + Pro).
+- **[Teleion Benchmarks & Evidence Portfolio](https://benchmarks.teleionlabs.com/portfolio/)**: Live interactive benchmarks, PIU-Bench, PACER, and reproducible verification suites.
+- **[LotsOfCompanies](https://lotsofcompanies.com/) & [Luxe Prompting](https://luxeprompting.com/)**: Practical AI workflow dispatches, prompt craft playbooks, and automation briefs.
+
+## Open-source automation, research & growth toolkits (MIT, stdlib-only)
+
+- **[equity-research-signal-kit](https://github.com/Amarel-Taylor-Scott/equity-research-signal-kit)**: Multi-factor equity research scorer (momentum, insider flow, supply-chain bottlenecks, valuation), walk-forward backtester, and fail-closed filing claim verifier.
+- **[pinterest-pin-studio](https://github.com/Amarel-Taylor-Scott/pinterest-pin-studio)**: Pinterest Idea-Pin batch planner, trigram-Jaccard duplicate blocker, human-paced board/URL cooldown scheduler, bulk CSV exporter, and `1000x1500` SVG card renderer.
+- **[human-pace-social-autoposter](https://github.com/Amarel-Taylor-Scott/human-pace-social-autoposter)**: Approval-gated durable SQLite auto-posting queue with link-free Facebook group guard, daily caps, idempotency keys, and instant rate-limit circuit breaker.
+- **[multi-signal-lead-scorer](https://github.com/Amarel-Taylor-Scott/multi-signal-lead-scorer)**: 4-factor ICP lead scoring engine and social engagement mechanics analyzer (archetypes, hook lifts, reply-loop nurturing).
+- **[medallion-org-brain-kit](https://github.com/Amarel-Taylor-Scott/medallion-org-brain-kit)**: Bronze -> Silver -> Gold SQLite FTS5 Knowledge Medallion with zero-secret scrubbing + seeded Monte Carlo recurring growth & stress-test simulator.
 
 ## Selected work
 
