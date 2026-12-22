@@ -1,5 +1,23 @@
 # Taylor Amarel
 
+<!-- Keep this top part short: who, then at most six links a first-time reader should open. Add new work inside the "Everything else" block below. -->
+
+Kaggle Notebooks Grandmaster and founder of [Teleion Labs](https://teleionlabs.com/). I study how AI systems fail people in high-stakes situations such as labor migration, and I build tools that check whether an AI answer can be relied on.
+
+## Start here
+
+| | What it is |
+|---|---|
+| **[DueCare](https://github.com/Amarel-Taylor-Scott/duecare-research/blob/main/docs/PAPER.md)** | A study of AI answers given to migrant workers: what happens when a warning and risky advice appear in the same answer. [Code and tests](https://github.com/TaylorAmarelTech/duecare). |
+| **[The Bad Investigator Problem (PIU-Bench)](https://benchmarks.teleionlabs.com/investigation/)** | A benchmark that asks whether an AI system checks a claim, changes its mind when the evidence changes, and gives advice that fits the person asking. [Repository](https://github.com/Amarel-Taylor-Scott/bad-investigator-multi-hop-benchmark). |
+| **[gpt-oss-20b red teaming, Honorable Mention (2025)](https://www.kaggle.com/competitions/openai-gpt-oss-20b-red-teaming/writeups/llm-complicity-in-modern-slavery-from-native-blind)** | The red-team findings that started the two projects above. |
+| **[Teleion Org Brain](https://teleionlabs.com/)** | One place for a team's prices, rules and steps, so every AI tool gives the same answer. Free to start. |
+| **[MCP servers directory](https://github.com/Amarel-Taylor-Scott/mcp-servers-directory)** | An open, machine-readable list of MCP servers. Pull requests are welcome. |
+| **[Papers](https://papers.tayloramarel.com/)** | Research notes and longer write-ups. [Kaggle profile](https://www.kaggle.com/taylorsamarel). |
+
+<details>
+<summary><strong>Everything else: toolkits, directories, studies and archives</strong></summary>
+
 I am a [Kaggle Notebooks Grandmaster](https://www.kaggle.com/taylorsamarel) and the founder of [Teleion Labs](https://teleionlabs.com/). I build domain-agnostic multi-agent Org Brain infrastructure, evaluation harnesses, open directories, automation toolkits, and reproducible benchmarks, studying how AI systems behave when evidence is distributed or conflicting across records. Previously, I built applied decision-support and protection software for four years at Migrasia.
 
 ## Production platforms, directories & publications
@@ -84,3 +102,5 @@ That principle drives broader evaluation design: test what an agent checked, whe
 - [Replay Diff Kit](https://github.com/Amarel-Taylor-Scott/replay-diff-kit) and [AgentTape](https://github.com/Amarel-Taylor-Scott/agenttape) replay tool calls to pinpoint the first divergence between runs.
 - Continuum *(archival adaptive-routing study)* tests when a smaller model can handle a recurring task.
 - [Evaluation Evidence Kit](https://github.com/Amarel-Taylor-Scott/evaluation-evidence-kit) · [Browse projects](https://amarel-taylor-scott.github.io/projects/)
+
+</details>
