@@ -20,6 +20,14 @@ Kaggle Notebooks Grandmaster and founder of [Teleion Labs](https://amarel-taylor
 
 I am a [Kaggle Notebooks Grandmaster](https://www.kaggle.com/taylorsamarel) and the founder of [Teleion Labs](https://amarel-taylor-scott.github.io/). I build the Teleion Org Brain, evaluation harnesses, open directories, automation toolkits, and reproducible benchmarks, studying how AI systems behave when evidence is distributed or conflicting across records. Previously, I built applied decision-support and protection software for four years at Migrasia.
 
+## Animal motion in Three.js
+
+[![A river otter swims below the surface and returns for air](https://raw.githubusercontent.com/Amarel-Taylor-Scott/fieldwork-quadrupeds/current-v1/media/current.webp)](https://amarel-taylor-scott.github.io/fieldwork-quadrupeds/current.html)
+
+[Fieldwork](https://github.com/Amarel-Taylor-Scott/fieldwork-quadrupeds) is my Three.js lab for studying how four-legged animals move. [Pause the otter mid-stroke](https://amarel-taylor-scott.github.io/fieldwork-quadrupeds/current.html?mode=Paddle&layer=cut&at=6.44) and switch between bone, muscle and coat. The swim follows a hand-authored stroke.
+
+In a separate [fox experiment](https://amarel-taylor-scott.github.io/fieldwork-quadrupeds/forecast.html), a small model learns from toe marks in one snow recording. Try changing its weights, then check the frames where a simpler rule did better. The [motion learning guide](https://github.com/Amarel-Taylor-Scott/awesome-motion-learning-animation-rigging-skills-and-frameworks#rebuild-a-swimming-stroke) includes an exercise you can run in Python.
+
 ## Production platforms, directories & publications
 
 - **[Teleion Org Brain](https://github.com/Amarel-Taylor-Scott/medallion-org-brain-kit/tree/main/plugins/teleion-org-brain)**: a combined graph and vector database that supercharges your bots and agents, from the first day. No engineers needed. $49 a month, customer support, 30-day refund, no questions asked. [Start](https://teleionlabs.com/brain)
